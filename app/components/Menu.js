@@ -2,39 +2,53 @@ import MenuCard from "./MenuCard";
 
 const itens = [
   {
-    categoria: "Antepastos",
+    categoria: "🥩 Carnes Grelhadas e Salteadas",
     pratos: [
-      { nome: "Burrata com Tomate", descricao: "Burrata cremosa com tomate sweet grape e azeite extravirgem.", preco: "R$ 62,00" },
-      { nome: "Carpaccio di Manzo", descricao: "Finas fatias de filé mignon cru com rúcula, parmesão e alcaparras.", preco: "R$ 58,00" },
+      { nome: "Bife Acebolado", descricao: "Bife grelhado com cebola caramelizada, arroz e feijão.", preco: "R$ 38,90" },
+      { nome: "Bisteca Grelhada", descricao: "Bisteca suína grelhada com mandioca e vinagrete.", preco: "R$ 39,90" },
+      { nome: "Lomo Saltado", descricao: "Tiras de filé salteadas com tomate, cebola e fritas.", preco: "R$ 52,90" },
+      { nome: "Calabresa Acebolada", descricao: "Linguiça calabresa grelhada com arroz e feijão.", preco: "R$ 36,90" },
     ],
   },
   {
-    categoria: "Massas",
+    categoria: "🍛 Pratos Encorpados e Ensopados",
     pratos: [
-      { nome: "Fettuccine al Ragù", descricao: "Massa fresca ao molho de carne bovina cozida lentamente.", preco: "R$ 74,00" },
-      { nome: "Gnocchi di Patate", descricao: "Nhoque de batata artesanal ao molho de gorgonzola e nozes.", preco: "R$ 68,00" },
-      { nome: "Spaghetti alla Carbonara", descricao: "Receita clássica romana com guanciale, ovo e pecorino romano.", preco: "R$ 72,00" },
+      { nome: "Picadinho de Carne", descricao: "Cubos de carne ao molho, arroz, feijão e farofa.", preco: "R$ 41,90" },
+      { nome: "Seco de Res", descricao: "Carne bovina ensopada com coentro, cerveja e arroz.", preco: "R$ 49,90" },
+      { nome: "Cazuela de Vacuno", descricao: "Caldo encorpado de carne com legumes e milho verde.", preco: "R$ 47,90" },
     ],
   },
   {
-    categoria: "Risotos",
+    categoria: "🫘 Feijões e Pratos Completos",
     pratos: [
-      { nome: "Risoto de Limão Siciliano", descricao: "Arroz arbóreo cremoso com limão siciliano e parmesão.", preco: "R$ 76,00" },
-      { nome: "Risoto de Camarão", descricao: "Camarões salteados com arroz arbóreo, açafrão e ervas frescas.", preco: "R$ 89,00" },
+      { nome: "Feijoada Completa", descricao: "Feijão preto, carnes variadas, farofa, couve e laranja.", preco: "R$ 49,90" },
+      { nome: "Virado à Paulista", descricao: "Feijão virado, bisteca, ovo, linguiça e couve.", preco: "R$ 44,90" },
+      { nome: "Bandeja Paisa", descricao: "Feijão, arroz, carne moída, ovo, abacate e toucinho.", preco: "R$ 54,90" },
+
     ],
   },
   {
-    categoria: "Carnes",
+    categoria: "🍤 Frutos do Mar",
     pratos: [
-      { nome: "Filé à Parmegiana", descricao: "Filé mignon empanado com molho de tomate e parmesão gratinado.", preco: "R$ 98,00" },
-      { nome: "Ossobuco alla Milanese", descricao: "Clássico italiano com músculo bovino braseado e gremolata.", preco: "R$ 112,00" },
+      { nome: "Bobó de Camarão", descricao: "Camarão em creme de mandioca com azeite de dendê.", preco: "R$ 59,90" },
+      { nome: "Moqueca de Peixe", descricao: "Peixe cozido no leite de coco, dendê, tomate e coentro.", preco: "R$ 57,90" },
+      { nome: "Ceviche Clássico", descricao: "Peixe marinado em limão, cebola roxa, coentro e pimenta.", preco: "R$ 52,90" },
     ],
   },
   {
-    categoria: "Sobremesas",
+    categoria: "🥣 Sopas e Caldos",
     pratos: [
-      { nome: "Tiramisù", descricao: "Receita tradicional com mascarpone, café espresso e cacau.", preco: "R$ 38,00" },
-      { nome: "Panna Cotta", descricao: "Creme cozido italiano com calda de frutas vermelhas.", preco: "R$ 34,00" },
+      { nome: "Locro de Papa", descricao: "Sopa cremosa de batata com queijo e creme de leite.", preco: "R$ 38,90" },
+      { nome: "Caldo de Mocotó", descricao: "Caldo gelatinoso de pé bovino com temperos e legumes.", preco: "R$ 34,90" },
+      { nome: "Sopa Paraguaia", descricao: "Bolo salgado de fubá, queijo e cebola servido como acompanhamento.", preco: "R$ 29,90" },
+    ],
+  },
+  {
+    categoria: "🍖 Empanados e Fritos",
+    pratos: [
+      { nome: "Filé à Milanesa", descricao: "Filé empanado crocante com fritas e salada.", preco: "R$ 42,90" },
+      { nome: "Frango à Milanesa", descricao: "Peito de frango empanado com purê de batata e salada.", preco: "R$ 38,90" },
+      { nome: "Salteñas", descricao: "Pastéis assados recheados com carne, batata e azeitona.", preco: "R$ 32,90" },
     ],
   },
 ];
